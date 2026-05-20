@@ -1,0 +1,26 @@
+[
+  {
+    "participantId": "P1",
+    "sport": "Running",
+    "duration": {
+      "minutes": 2,
+      "seconds": 50
+    }
+  },
+  {
+    "participantId": "P1",
+    "sport": "Swimming",
+    "duration": {
+      "minutes": 1,
+      "seconds": 30
+    }
+  },
+  {
+    "participantId": "P2",
+    "sport": "Running",
+    "duration": {
+      "minutes": 3,
+      "seconds": 10
+    }
+  }
+]
